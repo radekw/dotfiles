@@ -18,12 +18,14 @@
   # The home.packages option allows you to install Nix packages into your
   # environment.
   home.packages = [
+    pkgs.direnv
     pkgs.tmux
     pkgs.neovim
     pkgs.fzf
     pkgs.ripgrep
     pkgs.fd
     pkgs.lazygit
+    pkgs.delta
     pkgs.gh
     pkgs.eza
     pkgs.zoxide
@@ -38,8 +40,12 @@
     pkgs.sops
     pkgs.age
     pkgs.uv
+    pkgs.ty
+    pkgs.ruff
     pkgs.ffmpeg
     pkgs.nodejs_24
+    pkgs.zstd
+    pkgs.dos2unix
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.
     # pkgs.hello
